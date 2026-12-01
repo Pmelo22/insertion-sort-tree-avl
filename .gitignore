@@ -1,0 +1,8 @@
+bin/
+obj/
+*.o
+*.exe
+*.depend
+*.layout
+__pycache__/
+.DS_Store
