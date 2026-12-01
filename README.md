@@ -20,6 +20,8 @@ graficos/
     *.png                  gráficos gerados
 relatorio/
     relatorio.pdf
+apresentacao/
+    Slides-InsertionSort-TreeSortAVL.pdf
 ```
 
 ## Como rodar
